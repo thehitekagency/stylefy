@@ -25,4 +25,4 @@ Stylefy is a community for discovering personal style, sharing outfits, and gett
 - Live on the App Store for iPhone and iPad (iOS 16.4 or later)
 
 ---
-Project by [The Hitek Agency](https://thehitekagency.com) — a Houston-based software development company.
+Project by [The Hitek Agency](https://thehitekagency.com): a Houston-based software development company.
